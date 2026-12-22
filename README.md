@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=210&section=header&text=Campus%20Placement%20Portal&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Recruitment%20%26%20Drive%20Management%20%7C%20Flask%20%2B%20SQLite%20%2B%20OpenAPI&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Campus Placement Portal Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=210&section=header&text=Campus%20Placement%20Portal&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Recruitment%20and%20Drive%20Management%20%7C%20Flask%20%2B%20SQLite%20%2B%20OpenAPI&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Campus Placement Portal Banner" />
 
 <p>
   <a href="https://github.com/j-pushkaraj/MAD_1_Placement_Portal_Application/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/MAD_1_Placement_Portal_Application?style=for-the-badge&color=2563eb&logo=github" alt="GitHub Stars" /></a>
@@ -129,7 +129,7 @@ flowchart TD
 | **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) | Modular Blueprint routing (`admin`, `company`, `student`, `api`) & Jinja2 templating |
 | **Authentication** | ![Flask-Login](https://img.shields.io/badge/Flask--Login-2563eb?style=flat-square&logo=python&logoColor=white) | Session lifecycle management & custom role-based route decorators |
 | **ORM & Database** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | Relational modeling, unique constraints, and local persistent storage |
-| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/Jinja2_%2F_HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Responsive role-specific dashboards, modals, and Inter typography |
+| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/Jinja2_%20_HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Responsive role-specific dashboards, modals, and Inter typography |
 | **API Specification** | ![OpenAPI](https://img.shields.io/badge/OpenAPI-3.0-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) | Machine-readable schema for JSON endpoints in `api.yaml` |
 
 ---
