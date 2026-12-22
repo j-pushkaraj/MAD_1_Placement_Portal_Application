@@ -79,7 +79,7 @@ flowchart TD
     end
 
     subgraph Persistence["Storage Layer"]
-        DB[("SQLite (instance/placement_portal.db)")]
+        DB[("SQLite - instance/placement_portal.db")]
         Uploads["Static Uploads (resumes/ & logos/)"]
     end
 
@@ -89,7 +89,7 @@ flowchart TD
     Auth --> AdminBP
     Auth --> CompBP
     Auth --> StudBP
-    ExtClient -->|"GET JSON"| ApiBP
+    ExtClient -->|GET JSON| ApiBP
 
     AdminBP --> DB
     CompBP --> DB
