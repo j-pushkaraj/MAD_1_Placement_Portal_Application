@@ -1,22 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Campus%20Placement%20Portal&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=End-to-End%20Recruitment%20and%20Drive%20Management%20%7C%20Flask%20%2B%20SQLite%20%2B%20OpenAPI&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Campus Placement Portal Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=210&section=header&text=Campus%20Placement%20Portal&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Recruitment%20and%20Drive%20Management%20%7C%20Flask%20%2B%20SQLite%20%2B%20OpenAPI&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Campus Placement Portal Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=760&height=34&lines=Centralized+Admin%2C+Company+and+Student+Placement+Workflows;Multi-Role+Drive+Packages%2C+Resume+Uploads+and+LPA+Analytics;Modular+Flask+Blueprints+with+OpenAPI+3.0+REST+Endpoints" alt="Animated Highlights" />
+  </p>
+
 
 <p>
-  <a href="https://github.com/j-pushkaraj/MAD_1_Placement_Portal_Application/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/MAD_1_Placement_Portal_Application?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/MAD_1_Placement_Portal_Application/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/MAD_1_Placement_Portal_Application?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/MAD_1_Placement_Portal_Application?style=flat-square&labelColor=090A0F&color=1E293B" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/MAD_1_Placement_Portal_Application?style=flat-square&labelColor=090A0F&color=1E293B" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/MAD_1_Placement_Portal_Application/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/MAD_1_Placement_Portal_Application?style=for-the-badge&color=2563eb&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/MAD_1_Placement_Portal_Application/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/MAD_1_Placement_Portal_Application?style=for-the-badge&color=1d4ed8&logo=github" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/MAD_1_Placement_Portal_Application?style=for-the-badge&color=0284c7" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/MAD_1_Placement_Portal_Application?style=for-the-badge&color=0369a1" alt="Last Commit" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.x-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Flask--Login-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask-Login" />
-  <img src="https://img.shields.io/badge/Bootstrap-5.3-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/OpenAPI-3.0-1E293B?logo=openapiinitiative&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="OpenAPI 3.0" />
-  <img src="https://img.shields.io/badge/SQLite-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Flask--Login-1e3a8a?style=for-the-badge&logo=python&logoColor=white" alt="Flask-Login" />
+  <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/OpenAPI-3.0-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI 3.0" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
 <p>
@@ -32,11 +36,11 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Overview
+## 🌟 Overview
 
 **MAD 1 Placement Portal Application** is a centralized web platform engineered for university placement cells to coordinate **Students**, **Recruiting Companies**, and **Institute Administrators** across the entire campus hiring lifecycle.
 
@@ -48,11 +52,11 @@ Built with modular **Flask Blueprints**, **Flask-Login** session security, **SQL
 - **🛡️ Placement Integrity Controls**: Database-enforced unique application constraints, blacklisting for both students and companies, deadline filtering, and placement status locks once a student is marked `Placed`.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Role-Based Features Showcase
+## 🎯 Role-Based Features Showcase
 
 | Role | Core Capabilities | Governance & Workflow Highlights |
 |---|---|---|
@@ -61,11 +65,11 @@ Built with modular **Flask Blueprints**, **Flask-Login** session security, **SQL
 | **🎓 Student** | • Registration & profile management (department, CGPA, contact, resume PDF upload)<br>• Browse active `Approved` placement drives with upcoming deadlines<br>• One-click drive application & complete chronological application history | • Duplicate-application prevention via DB unique constraint<br>• Automatic blocks for blacklisted or already-placed students<br>• Detailed drive inspection with offered role & package breakdowns |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## System Architecture
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
@@ -105,20 +109,20 @@ flowchart TD
     StudBP --> Uploads
     Auth --> Uploads
 
-    style AdminUI fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style CompUI fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style StudUI fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style ExtClient fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Auth fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style AdminBP fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style CompBP fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style StudBP fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style ApiBP fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style DB fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style Uploads fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style AdminUI fill:#1e3a8a,stroke:#60a5fa,color:#ffffff
+    style CompUI fill:#1d4ed8,stroke:#93c5fd,color:#ffffff
+    style StudUI fill:#0284c7,stroke:#7dd3fc,color:#ffffff
+    style ExtClient fill:#0f766e,stroke:#5eead4,color:#ffffff
+    style Auth fill:#0f172a,stroke:#38bdf8,color:#ffffff
+    style AdminBP fill:#1e40af,stroke:#93c5fd,color:#ffffff
+    style CompBP fill:#1e40af,stroke:#93c5fd,color:#ffffff
+    style StudBP fill:#1e40af,stroke:#93c5fd,color:#ffffff
+    style ApiBP fill:#065f46,stroke:#34d399,color:#ffffff
+    style DB fill:#0c4a6e,stroke:#38bdf8,color:#ffffff
+    style Uploads fill:#334155,stroke:#94a3b8,color:#ffffff
 ```
 
-### Relational Data Model
+### 🗄️ Relational Data Model
 
 - **`User`** → Base authentication & RBAC (`admin`, `company`, `student`) with 1:1 links to `Company` or `Student`.
 - **`Company`** → Recruiter profile, logo, approval state (`Pending`, `Approved`, `Rejected`), blacklist flag, and 1:N `PlacementDrive`.
@@ -126,26 +130,26 @@ flowchart TD
 - **`Student` + `Application`** → Academic profile, resume path, cached final placement outcome (`placed_company_id`, `placed_role`, `package`), and unique `(student_id, drive_id)` applications linked to an optional `selected_job_id`.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Tech Stack
+## 💻 Tech Stack
 
 | Layer | Technology | Purpose |
 |---|---|---|
-| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Modular Blueprint routing (`admin`, `company`, `student`, `api`) & Jinja2 templating |
-| **Authentication** | ![Flask-Login](https://img.shields.io/badge/Flask--Login-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Session lifecycle management & custom role-based route decorators |
-| **ORM & Database** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![SQLite](https://img.shields.io/badge/SQLite-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Relational modeling, unique constraints, and local persistent storage |
-| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![HTML5](https://img.shields.io/badge/Jinja2_%20_HTML5-1E293B?logo=html5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Responsive role-specific dashboards, modals, and Inter typography |
-| **API Specification** | ![OpenAPI](https://img.shields.io/badge/OpenAPI-3.0-1E293B?logo=openapiinitiative&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Machine-readable schema for JSON endpoints in `api.yaml` |
+| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) | Modular Blueprint routing (`admin`, `company`, `student`, `api`) & Jinja2 templating |
+| **Authentication** | ![Flask-Login](https://img.shields.io/badge/Flask--Login-2563eb?style=flat-square&logo=python&logoColor=white) | Session lifecycle management & custom role-based route decorators |
+| **ORM & Database** | ![SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | Relational modeling, unique constraints, and local persistent storage |
+| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/Jinja2_%20_HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Responsive role-specific dashboards, modals, and Inter typography |
+| **API Specification** | ![OpenAPI](https://img.shields.io/badge/OpenAPI-3.0-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white) | Machine-readable schema for JSON endpoints in `api.yaml` |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Python** `3.8+`
@@ -181,7 +185,7 @@ flowchart TD
    ```
    > Open **`http://127.0.0.1:5005`** in your browser.
 
-### Default Credentials
+### 🔑 Default Credentials
 
 | Role | Username | Password | Email |
 |---|---|---|---|
@@ -190,16 +194,16 @@ flowchart TD
 > Students and Companies can self-register directly via `/register/student` and `/register/company`. Newly registered companies require Admin approval before logging in.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="routes-and-api"></a>
-## Routes & JSON API
+## 🔌 Routes & JSON API
 
 <details open>
 <summary><strong>Click to expand / collapse JSON REST API & Role Routes</strong></summary>
 
-### JSON REST API (`/api` — OpenAPI 3.0 Spec in `api.yaml`)
+### 📡 JSON REST API (`/api` — OpenAPI 3.0 Spec in `api.yaml`)
 | Method | Endpoint | Description |
 |---|---|---|
 | `GET` | `/api/students` | Returns all registered students (`id`, `full_name`, `department`, `cgpa`, `placement_status`). |
@@ -207,7 +211,7 @@ flowchart TD
 | `GET` | `/api/drives` | Returns all placement drives (`id`, `company`, `job_title`, `status`, `deadline`). |
 | `GET` | `/api/applications` | Returns all student applications (`id`, `student`, `drive`, `company`, `status`, `date`). |
 
-### Web Application Blueprints
+### 🌐 Web Application Blueprints
 | Prefix | Key Routes | Role Access |
 |---|---|---|
 | `/` | `/`, `/login`, `/register/student`, `/register/company`, `/logout` | Public / Auth |
@@ -218,11 +222,11 @@ flowchart TD
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="structure"></a>
-## Project Structure
+## 📂 Project Structure
 
 ```text
 MAD_1_Placement_Portal_Application/
@@ -248,15 +252,15 @@ MAD_1_Placement_Portal_Application/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
-## Author
+## 👤 Author
 
 <div align="center">
 
 Built by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)** · Repository: [MAD_1_Placement_Portal_Application](https://github.com/j-pushkaraj/MAD_1_Placement_Portal_Application)
 
-<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:38bdf8&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
